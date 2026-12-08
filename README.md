@@ -106,7 +106,7 @@ Status: written and tested, not yet deployed to mainnet, not yet externally audi
 |---|---|
 | Website | [extra.rip](https://extra.rip) |
 | Whitepaper | [extra.rip/whitepaper.html](https://extra.rip/whitepaper.html) |
-| X | [@XRAtoken](https://x.com/XRAtoken) |
+| X | [@tokenXRA](https://x.com/TokenXRA) |
 | Telegram channel | [t.me/tokenEXTRA](https://t.me/tokenEXTRA) |
 | Community chat | [t.me/XRAcommunity](https://t.me/XRAcommunity) |
 | DEX Screener | [XRA / USDT](https://dexscreener.com/bsc/0x72a4907485cc4dc4755ad3a4047d10504b7915fe) |
