@@ -75,12 +75,12 @@ Status: written and tested, not yet deployed to mainnet, not yet externally audi
 - extra.rip live: daily edition, markets, obituaries, horoscopes, make-your-own front page, *Real or Rekt?*
 - Listed on DEX Screener and GeckoTerminal; X, Telegram channel and community chat open
 
-**Phase 2 · Paperwork — In progress**
+**Phase 2 · Paperwork — Live**
 - Whitepaper, FAQ, roadmap and tokenomics published ✓
 - Public GitHub ✓
-- Allocation wallets and locks listed on the site
+- Allocation wallets and locks listed on the site✓
 
-**Phase 3 · The press — Next**
+**Phase 3 · The press — In progress**
 - Press Pass and Front Page deployed and verified on BscScan
 - Wallet sign-in, reader tiers, personal editions and browser alerts
 - Editor's desk voting, daily banner auction and paid classifieds
